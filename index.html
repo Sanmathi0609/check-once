@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check Once</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>  <div id="toast" hidden></div>
+</main>
+    
+  <main class="app">
+    <header><p class="tagline">Do it once. Check it off.</p>
+<p id="greeting"></p>
+      <div>
+        
+        <h1>Check Once</h1>
+        <p class="tagline">Do it once. Check it off.</p>
+      </div>
+      <header>
+  <div>
+    <h1>Check Once</h1>
+    <p class="tagline">Do it once. Check it off.</p>
+    <p id="greeting"></p>
+  </div>
+  <button id="theme-toggle" type="button">Dark mode</button>
+</header>
+    </header>
+
+    <p id="count">0 left</p>
+    <p id="count">0 left</p>
+<div class="bar"><div id="bar-fill"></div></div>
+
+    <form id="form">
+      <input id="text" type="text" placeholder="What needs doing?" autocomplete="off">
+      <select id="priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <input id="due" type="date">
+      <button type="submit">Add</button>
+    </form>
+    <section class="toolbar">
+  <div id="filters">
+    <button type="button" data-filter="all" class="active">All</button>
+    <button type="button" data-filter="active">Active</button>
+    <button type="button" data-filter="done">Done</button>
+  </div>
+  <input id="search" type="search" placeholder="Search tasks...">
+</section>
+
+    <ul id="list"></ul>
+    <ul id="list"></ul>
+<p id="empty" hidden>Nothing here yet. Add your first task!</p>
+
+<footer>
+  <button id="export" type="button">Export</button>
+  <button id="clear" type="button">Clear completed</button>
+</footer>
+  </main>
+</body>
+</html>
